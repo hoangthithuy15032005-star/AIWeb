@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>My Function Menu</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+h1 {
+    color: white;
+    font-size: 35px;
+}
+
+select {
+    padding: 18px;
+    width: 300px;
+    border-radius: 15px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    background: white;
+}
+
+p {
+    color: white;
+    font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>✨ My Function Menu ✨</h1>
+<p>請選擇一個功能</p>
+
+<select id="menu" onchange="goPage()">
+<option value="">-- Select Menu --</option>
+<option value="https://www.google.com">1. Google</option>
+<option value="https://www.youtube.com">2. YouTube</option>
+<option value="https://www.facebook.com">3. Facebook</option>
+<option value="https://www.instagram.com">4. Instagram</option>
+<option value="https://www.wikipedia.org">5. Wikipedia</option>
+</select>
+
+<script>
+function goPage() {
+    let url = document.getElementById("menu").value;
+
+    if (url !== "") {
+        window.location.href = url;
+    }
+}
+</script>
+
+</body>
+</html>
